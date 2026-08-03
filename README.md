@@ -1,7 +1,5 @@
 # CRM Pro
 
-![CRM Pro Dashboard](https://via.placeholder.com/1000x500.png?text=CRM+Pro+Dashboard)
-
 **CRM Pro** is a modern, minimalist Customer Relationship Management (CRM) system built with PHP, MySQL, HTML, CSS, and vanilla JavaScript. It features a clean, spatial UI design and provides essential tools for managing customers, tasks, and invoices.
 
 ## 🚀 Features
@@ -53,10 +51,6 @@ After importing the database, use these credentials to log in:
     *   Email: `admin@crmpro.com`
     *   Password: `password`
 
-*   **User Login:**
-    *   Email: `john@crmpro.com`
-    *   Password: `password`
-
 *(Important: Change these default passwords immediately in a production environment!)*
 
 ## 📁 Project Structure
@@ -85,7 +79,3 @@ crm-pro/
     ├── tasks.php
     └── invoices.php
 ```
-
-## 📝 License
-
-This project is open-source and available under the [MIT License](LICENSE).
