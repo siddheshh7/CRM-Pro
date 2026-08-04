@@ -1,8 +1,4 @@
 <?php
-// ============================================
-// CRM Pro - Login Page (index.php)
-// File: index.php  (root of crm-pro/)
-// ============================================
 session_start();
 if (isset($_SESSION['user_id'])) {
     header('Location: ' . ($_SESSION['role'] === 'admin' ? '/crm-pro/admin/dashboard.php' : '/crm-pro/user/dashboard.php'));
